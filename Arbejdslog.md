@@ -21,6 +21,9 @@ Erik har lavet en tekst oppe i hjørnet hvor der står "Level 1", som kan bruges
 Erik har lavet en klasse til vores initSettings, så man har dem i InitSettings klassen og kan ændre dem der.    
 Erik har prøvet at opdele nogen af de andre ting i klasser også, men det kunne ikke rigtig gøres fordi nogen af de andre ting brugte hinandens objekter så de bliver i LabyrintSpilApp klassen for nu.
  
+Erik, så er det faktisk lykkes mig at lave en MazeMaker, der også er et mazespil.... Det er på ren fx... Det er ikke meget kode jeg har skrevet da jeg har brugt den dybe tallerken, de andre har opfundet! Så.... Jeg ved ikke om vi kan bruge det. Vi kunne evt. bruge bare MazeMaker delen til at lave flere niveauer og så få disse til at køre i Almas fxgl. Foruden vi nu vil have tid til virkelig at gøre spillet sjovt, med bomber, muderpools og tænke jeg, mulighed for at kunne "hoppe" et kvadrat over, ved tryk på hhv. en retnings knap samt spacebar for hoppet! Hvad syntes du om det?
+
+Skal jeg lægge det jeg har lavet/tyvstjålet(føler jeg lidt) dog open source m. tilladelse til brug, op?
 
 
 
