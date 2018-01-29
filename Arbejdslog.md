@@ -7,6 +7,7 @@ Først importerede vi, Alma's FXGL pakke, som modul. Så lavede vi et vindue i M
 Erik lavede en fin spiller i form af en kugle, der bevæger sig helt fint, ikke for hurtigt - med 2 pixels pr gang.
 28/01
 Så satte vi en bevægelsestæller ind, mest for at prøve det, samt for denne evt. kan være en konkurrence parameter, senere.
+Gjorde klar til textures og audio; src\assets\textures og src\assets\audio. Erik prøver at lave en labyrint med et traditionelt image png imedens jeg fortsætter med en MazeMaker....
 29/01
 Erik lavede tæller navnet om til skridttæller! Helt fint!.
 Prøver fortsat at lave en MazeMaker løsning, så spilleren kan lave sine egne labyrinter.... Det er nemmere sagt end gjort....
