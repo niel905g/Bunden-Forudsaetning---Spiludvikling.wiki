@@ -1,5 +1,3 @@
-# Arbejdslog
-
 Vi startede med at gennemgå hvad Almas havde lavet, og besluttede os så, efter nogen overvejelse, at prøve at lave et Labyrint spil (MazeRunner).
  
 ### 26/01
