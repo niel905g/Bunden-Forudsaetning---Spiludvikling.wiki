@@ -21,12 +21,18 @@ Erik har lavet en tekst oppe i hjørnet hvor der står "Level 1", som kan bruges
 Erik har lavet en klasse til vores initSettings, så man har dem i InitSettings klassen og kan ændre dem der.    
 Erik har prøvet at opdele nogen af de andre ting i klasser også, men det kunne ikke rigtig gøres fordi nogen af de andre ting brugte hinandens objekter så de bliver i LabyrintSpilApp klassen for nu.
  
-Erik, så er det faktisk lykkes mig at lave en MazeMaker, der også er et mazespil.... Det er på ren fx... Så.... Jeg ved ikke om vi kan bruge det. Vi kunne evt. bruge bare MazeMaker delen til at lave flere niveauer og så få disse til at køre i Almas fxgl. Foruden vi nu vil have tid til virkelig at gøre spillet sjovt, med bomber, muderpools og tænke jeg, mulighed for at kunne "hoppe" et kvadrat over, ved tryk på hhv. en retnings knap samt spacebar for hoppet! Hvad syntes du om det?
+Erik, så er det faktisk lykkes mig at lave en MazeMaker, der også er et mazespil.... Det er på ren fx og swing.. Så.... Jeg ved ikke om vi kan bruge det. Vi kunne evt. bruge bare MazeMaker delen til at lave flere niveauer og så få disse til at køre i Almas fxgl. Foruden vi nu vil have tid til virkelig at gøre spillet sjovt, med bomber, muderpools og tænke jeg, mulighed for at kunne "hoppe" et kvadrat over, ved tryk på hhv. en retnings knap samt spacebar for hoppet! Hvad syntes du om det?
 
 Godt, som eksempel kan vi senere tage en beslutning om vi kan bruge noget af det.
 
 ###30/01
-Prøvede med texture tests, så vel som entities og 
+Prøvede med texture tests, så vel som entities og intet fungerede. En image fil dækker vores player (kan nok overkommes med setVisible) men dette er ikke løsningen. Så prøvede jeg at lave flere entities af Wall hhv. vertikal og horizontal. Det er for tungt at bruge til at designe vores labyrint, så opgav det.
+
+Kikkede på Almas platformer tutorial, og så at han lavede entities i små felter (vi kunne give dem collitionkonditioner også), og så gemme dem i en array2d, som så kan loopes frem! Eller noget i den retning... 
+
+Så satte jeg en bib lyd på, der bibber hhv. ved key.F samt hver gang pixeltællern når 100+100 pixels. Jeg tænke det kunne vi bruge senere ved at lægge endnu en kondition ind, 100 pixels og player er på et f.eks. rødt felt, så gir det bombelyd og spilleren "slås" tilbage til start... Eller noget i den retning... Det kan vi siden se på. Gjorde også klar i initSetting til når vi senere laver en Intro og Menu/vejledning... hvad ved jeg. Det er deactivated, så ingen skade, hvis vi ikke når det! 
+
+Vi skal have løst labyrint problematikken nu. Det er det der holder os tilbage.
 
 
 
