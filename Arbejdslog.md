@@ -25,7 +25,7 @@ Erik, så er det faktisk lykkes mig at lave en MazeMaker, der også er et mazesp
 
 Godt, som eksempel kan vi senere tage en beslutning om vi kan bruge noget af det.
 
-###30/01
+### 30/01
 Prøvede med texture tests, så vel som entities og intet fungerede. En image fil dækker vores player (kan nok overkommes med setVisible) men dette er ikke løsningen. Så prøvede jeg at lave flere entities af Wall hhv. vertikal og horizontal. Det er for tungt at bruge til at designe vores labyrint, så opgav det.
 
 Kikkede på Almas platformer tutorial, og så at han lavede entities i små felter (vi kunne give dem collitionkonditioner også), og så gemme dem i en array2d, som så kan loopes frem! Eller noget i den retning... 
