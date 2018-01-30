@@ -25,5 +25,8 @@ Erik, så er det faktisk lykkes mig at lave en MazeMaker, der også er et mazesp
 
 Godt, som eksempel kan vi senere tage en beslutning om vi kan bruge noget af det.
 
+###30/01
+Prøvede med texture tests, så vel som entities og 
+
 
 
