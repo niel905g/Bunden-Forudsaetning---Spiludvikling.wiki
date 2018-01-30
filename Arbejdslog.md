@@ -26,13 +26,15 @@ Erik, så er det faktisk lykkes mig at lave en MazeMaker, der også er et mazesp
 Godt, som eksempel kan vi senere tage en beslutning om vi kan bruge noget af det.
 
 ### 30/01
-Prøvede med texture tests, så vel som entities og intet fungerede. En image fil dækker vores player (kan nok overkommes med setVisible) men dette er ikke løsningen. Så prøvede jeg at lave flere entities af Wall hhv. vertikal og horizontal. Det er for tungt at bruge til at designe vores labyrint, så opgav det.
+Niels prøvede med texture tests, så vel som entities og intet fungerede. En image fil dækker vores player (kan nok overkommes med setVisible) men dette er ikke løsningen. Så prøvede Niels at lave flere entities af Wall hhv. vertikal og horizontal. Det er for tungt at bruge til at designe vores labyrint, så opgav det.
 
-Kikkede på Almas platformer tutorial, og så at han lavede entities i små felter (vi kunne give dem collitionkonditioner også), og så gemme dem i en array2d, som så kan loopes frem! Eller noget i den retning... 
+Niels kiggede på Almas platformer tutorial, og så at han lavede entities i små felter (vi kunne give dem collision conditioner også), og så gemme dem i en array2d, som så kan loopes frem! Eller noget i den retning... 
 
-Så satte jeg en bib lyd på, der bibber hhv. ved key.F samt hver gang pixeltællern når 100+100 pixels. Jeg tænke det kunne vi bruge senere ved at lægge endnu en kondition ind, 100 pixels og player er på et f.eks. rødt felt, så gir det bombelyd og spilleren "slås" tilbage til start... Eller noget i den retning... Det kan vi siden se på. Gjorde også klar i initSetting til når vi senere laver en Intro og Menu/vejledning... hvad ved jeg. Det er deactivated, så ingen skade, hvis vi ikke når det! 
+Så satte Niels en bib lyd på, der bibber hhv. ved key.F samt hver gang pixeltællern når 100+100 pixels. Niels tænke det kunne vi bruge senere ved at lægge endnu en kondition ind, 100 pixels og player er på et f.eks. rødt felt, så gir det bombelyd og spilleren "slås" tilbage til start... Eller noget i den retning... Det kan vi siden se på. Gjorde også klar i initSetting til når vi senere laver en Intro og Menu/vejledning... hvad ved jeg. Det er deactivated, så ingen skade, hvis vi ikke når det! 
 
 Vi skal have løst labyrint problematikken nu. Det er det der holder os tilbage.
+
+Erik startede med at lave en test væg som kunne bruges sammen med kollisioner, og lavede den sådan så spilleren ikke kan gå igennem væggen ved hjælp af if statements. Prøvede at finde ud af hvordan man kunne tegne labyrinten ved hjælp af rektangler, og fandt på en løsning ved at lave for loops der laver en masse rektangler i et område som gemmer dem i et 2D Entity array og så kan man bruge removeFromWorld metoden til at fjerne de rektangler som man ikke skal bruge for at lave en labyrint.
 
 
 
