@@ -36,5 +36,6 @@ Vi skal have løst labyrint problematikken nu. Det er det der holder os tilbage.
 
 Erik startede med at lave en test væg som kunne bruges sammen med kollisioner, og lavede den sådan så spilleren ikke kan gå igennem væggen ved hjælp af if statements. Prøvede at finde ud af hvordan man kunne tegne labyrinten ved hjælp af rektangler, og fandt på en løsning ved at lave for loops der laver en masse rektangler i et område som gemmer dem i et 2D Entity array og så kan man bruge removeFromWorld metoden til at fjerne de rektangler som man ikke skal bruge for at lave en labyrint.
 
+### 31/01
 
-
+Vi snakkede med Andras til vejledningen og fandt ud af at der ikke var nogen nem løsning til at fjerne de rektangler vi ikke skulle bruge, for at tegne vejene i labyrinten. Niels har lavet en labyrint i en MazeMaker og sendt den til Erik. Erik har skrevet massere af kode til at fjerne de mange rektangler ved hjælp af nogen koordinater, lidt for loops og ellers ved at kalde på removeFromWorld metoden og lave en labyrint magen til den som Niels har lavet. Koden til at fjerne de mange rektangler er blevet lagt i sin egen metode så man kan kalde på den for at fjerne dem.
