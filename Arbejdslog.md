@@ -26,6 +26,7 @@ Erik, så er det faktisk lykkes mig at lave en MazeMaker, der også er et mazesp
 Godt, som eksempel kan vi senere tage en beslutning om vi kan bruge noget af det.
 
 ### 30/01
+
 Niels prøvede med texture tests, så vel som entities og intet fungerede. En image fil dækker vores player (kan nok overkommes med setVisible) men dette er ikke løsningen. Så prøvede Niels at lave flere entities af Wall hhv. vertikal og horizontal. Det er for tungt at bruge til at designe vores labyrint, så opgav det.
 
 Niels kiggede på Almas platformer tutorial, og så at han lavede entities i små felter (vi kunne give dem collision conditioner også), og så gemme dem i en array2d, som så kan loopes frem! Eller noget i den retning... 
@@ -39,3 +40,7 @@ Erik startede med at lave en test væg som kunne bruges sammen med kollisioner, 
 ### 31/01
 
 Vi snakkede med Andras til vejledningen og fandt ud af at der ikke var nogen nem løsning til at fjerne de rektangler vi ikke skulle bruge, for at tegne vejene i labyrinten. Niels har lavet en labyrint i en MazeMaker og sendt den til Erik. Erik har skrevet massere af kode til at fjerne de mange rektangler ved hjælp af nogen koordinater, lidt for loops og ellers ved at kalde på removeFromWorld metoden og lave en labyrint magen til den som Niels har lavet. Koden til at fjerne de mange rektangler er blevet lagt i sin egen metode så man kan kalde på den for at fjerne dem.
+
+### 01/02
+
+Niels forsøger ved hjælp af Andras forslag i MyMap at lette arbejdet med at fjerne rektangler. Det er nok lidt mindre arbejde at definere labyrintens koordinater i en loop først for derefter automatisk at fjerne rektanglerne. Desværre skal vi stadig tegne labyrinten først og manuelt indskrive koordinaterne i array,en, så indtil vi har fundet en complet løsning fortsætter Erik med at skabe labyrinterne. Vi har jo en dead-line!
