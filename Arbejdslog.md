@@ -44,3 +44,7 @@ Vi snakkede med Andras til vejledningen og fandt ud af at der ikke var nogen nem
 ### 01/02
 
 Niels forsøger ved hjælp af Andras forslag i MyMap at lette arbejdet med at fjerne rektangler. Det er nok lidt mindre arbejde at definere labyrintens koordinater i en loop først for derefter automatisk at fjerne rektanglerne, end det modsatte. Desværre skal vi stadig tegne labyrinten først og manuelt indskrive koordinaterne i array,en, så indtil vi har fundet en complet løsning fortsætter Erik med at skabe labyrinterne. Vi har jo en dead-line! 
+
+### 02/02
+
+Erik har lavet en væg ved starten og slutningen så man ikke kan gå uden for labyrinten. Har også været i gang med at udvikle en metode til at generere den næste level når man har klaret den første og lave den næste level.
