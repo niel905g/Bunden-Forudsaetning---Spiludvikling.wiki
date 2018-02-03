@@ -48,3 +48,7 @@ Niels forsøger ved hjælp af Andras forslag i MyMap at lette arbejdet med at fj
 ### 02/02
 
 Erik har lavet en væg ved starten og slutningen så man ikke kan gå uden for labyrinten. Har også været i gang med at udvikle en metode til at generere den næste level når man har klaret den første og lave den næste level.
+
+### 03/02
+
+Erik er blevet færdig med at lave den næste bane og en metode som skifter til den næste bane når man når til slutningen i den første. Det blev lidt kompliceret men det virker.
