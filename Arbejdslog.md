@@ -55,7 +55,7 @@ Erik er blevet færdig med at lave den næste bane og en metode som skifter til 
 
 ### 04/02
 
-Brugte Niels til at spørge rundt på forskellige "Kloge Åge" diskussions grupper hvor han fik et svar, som er en mulig løsning på at lave vores labyrinter nemmere, nemlig ved at læse et tekstfil, nemlig spillets "Level 0.map" osv. med en String reverse og så parse til en array2d eller metode. (Metoden Erik har skabt til at fjerne entities, evt.) Niels var desværre ikke modig nok til også at spørge om hvad en string reverse så er? Nå, det er vel til at finde ud af....
+D. 4/2 brugte Niels til at spørge rundt på forskellige "Kloge Åge" diskussions grupper hvor han fik et svar, som er en mulig løsning på at lave vores labyrinter nemmere, nemlig ved at læse et tekstfil, nemlig spillets "Level 0.map" osv. med en String reverse og så parse til en array2d eller metode. (Metoden Erik har skabt til at fjerne entities, evt.) Niels var desværre ikke modig nok til også at spørge om hvad en string reverse så er? Nå, det er vel til at finde ud af....
 
 Erik lavede labyrinten i Level 2 færdig! Kæmpe arbejde! Updatede spillet til FXGL 4.2
 
