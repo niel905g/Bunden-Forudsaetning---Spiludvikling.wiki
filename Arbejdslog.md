@@ -52,3 +52,13 @@ Erik har lavet en væg ved starten og slutningen så man ikke kan gå uden for l
 ### 03/02
 
 Erik er blevet færdig med at lave den næste bane og en metode som skifter til den næste bane når man når til slutningen i den første. Det blev lidt kompliceret men det virker.
+
+### 04/02
+
+Brugte Niels til at spørge rundt på forskellige "Kloge Åge" diskussions grupper hvor han fik et svar, som er en mulig løsning på at lave vores labyrinter nemmere, nemlig ved at læse et tekstfil, nemlig spillets "Level 0.map" osv. med en String reverse og så parse til en array2d eller metode. (Metoden Erik har skabt til at fjerne entities, evt.) Niels var desværre ikke modig nok til også at spørge om hvad en string reverse så er? Nå, det er vel til at finde ud af....
+
+Erik lavede labyrinten i Level 2 færdig! Kæmpe arbejde! Updatede spillet til FXGL 4.2
+
+### 05/02
+
+Niels satte nogle 3 coins ind, hhv. i Level 1 og i Level 2, som entities. Efter nogle tests lykkes det også at sætte lyd til, når player "spiser"/passerer hen over mønterne, der forsvinder. Da der ikke var anden lyd til rådighed blev det samme bib lyd, men hvis Erik har/kan finde en "klingende" - "pling" vil den være bedre. :)
