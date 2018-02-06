@@ -1,17 +1,21 @@
 Vi startede med at gennemgå hvad Almas havde lavet, og besluttede os så, efter nogen overvejelse, at prøve at lave et Labyrint spil (MazeRunner).
  
 ### 26/01
+
 Først importerede vi, Alma's FXGL pakke, som modul. Så lavede vi et vindue i Main, som vi kalder LabyrintSpilApp. 
 Heri importerede vi så alle hans packages i vores LabyrintSpilApp og extended denne med GameApplication.
 
 ### 27/01
+
 Erik lavede en fin spiller i form af en kugle, der bevæger sig helt fint, ikke for hurtigt - med 2 pixels pr gang.
 
 ### 28/01
+
 Så satte vi en bevægelsestæller ind, mest for at prøve det, samt for denne evt. kan være en konkurrence parameter, senere.
 Gjorde klar til textures og audio; src\assets\textures og src\assets\audio. Erik prøver at lave en labyrint med et traditionelt image png imedens jeg fortsætter med en MazeMaker....
 
 ### 29/01
+
 Erik lavede tæller navnet om til skridttæller! Helt fint!.
 Niels prøver fortsat at lave en MazeMaker løsning, så spilleren kan lave sine egne labyrinter.... Det er nemmere sagt end gjort....  
 Niels prøvede med en alm java fx for at se om der ikke var en pane med regneark, men det var der ikke... Opgav.  
@@ -63,5 +67,9 @@ Erik lavede labyrinten i Level 2 færdig! Kæmpe arbejde! Updatede spillet til F
 
 Niels satte nogle 3 coins ind, hhv. i Level 1 og i Level 2, som entities. Efter nogle tests lykkes det også at sætte lyd til, når player "spiser"/passerer hen over mønterne, der forsvinder. Da der ikke var anden lyd til rådighed blev det samme bib lyd, men hvis Erik har/kan finde en "klingende" - "pling" vil den være bedre. :)
 
-Erik fandt en bedre klingende lyd til når coins bliver samlet op, og tilføjet den til projektet. Har lavet coins variablen om til et array hvor man kan gemme 100 coins i den, men den kan senere udvides hvis vi har brug for at gemme flere coins i den. Har lavet en int variabel til at tælle point. Har gemt hver coin i coin arrayet i hver sit nummer, coin[0], coin[1], coin[2] osv. Har lavet en metode til at fjerne alle coins fra en level til når der kommer et level skift. Har lavet en metode for at fjerne wall til den 3 level, og en metode til at fjerne alle walls på en mere logisk måde for at skifte level. Har tilføjet noget i collision mellem player og coin så der bliver tilføjet 100 point til pointCounter variablen og teksten som viser point, bliver opdateret. 
+Erik fandt en bedre klingende lyd til når coins bliver samlet op, og tilføjet den til projektet. Har lavet coins variablen om til et array hvor man kan gemme 100 coins i den, men den kan senere udvides hvis vi har brug for at gemme flere coins i den. Har lavet en int variabel til at tælle point. Har gemt hver coin i coin arrayet i hver sit nummer, coin[0], coin[1], coin[2] osv. Har lavet en metode til at fjerne alle coins fra en level til når der kommer et level skift. Har lavet en metode for at fjerne wall til den 3 level, og en metode til at fjerne alle walls på en mere logisk måde for at skifte level. Har tilføjet noget i collision mellem player og coin så der bliver tilføjet 100 point til pointCounter variablen og teksten som viser point, bliver opdateret.
+
+### 06/02
+
+Niels forsætter med at indsætte flere coins på level 2. Samt har undersøgt / lavet en stopwatch class til senere brug for at tage tid på hver enkelt vs. coins opsamlet!
 
