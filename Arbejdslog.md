@@ -73,5 +73,9 @@ Erik fandt en bedre klingende lyd til når coins bliver samlet op, og tilføjet 
 
 ### 06/02
 
-Niels forsætter med at indsætte flere coins på level 2. Samt har undersøgt / lavet en stopwatch class til senere brug for at tage tid på hver enkelt player vs. coins opsamlet!
+Niels forsætter med at indsætte flere coins på level 2. Samt har undersøgt / lavet en stopwatch class til senere brug for at tage tid på hver enkelt player vs. coins opsamlet (måske)! Efter at have siddet hele dagen og indsat coins så alle tre levels nu er vel tildelt, så er jeg ikke særlig opsat på andet end at hvile øjnene. Hvis Erik lige retter ind på Stopwatch klassen, har vi en timer, ellers ikke! Jeg laver ikke mere nu. Har allerede brugt langt over 50 timer på det her!
+
+### 07/02
+
+
 
