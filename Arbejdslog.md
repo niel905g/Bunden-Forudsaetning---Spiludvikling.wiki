@@ -51,11 +51,11 @@ Erik har lavet en væg ved starten og slutningen så man ikke kan gå uden for l
 
 ### 03/02
 
-Erik er blevet færdig med at lave den næste bane og en metode som skifter til den næste bane når man når til slutningen i den første. Det blev lidt kompliceret men det virker.
+Erik er blevet færdig med at lave den næste Level og en metode som skifter til den næste Level når man når til slutningen af den første. Det blev lidt kompliceret men det virker.
 
 ### 04/02
 
-D. 4/2 brugte Niels til at spørge rundt på forskellige "Kloge Åge" diskussions grupper hvor han fik et svar, som er en mulig løsning på at lave vores labyrinter nemmere, nemlig ved at læse et tekstfil, nemlig spillets "Level 0.map" osv. med en String reverse og så parse til en array2d eller metode. (Metoden Erik har skabt til at fjerne entities, evt.) Niels var desværre ikke modig nok til også at spørge om hvad en string reverse så er? Nå, det er vel til at finde ud af....
+D. 4/2 brugte Niels til at spørge rundt på forskellige "Kloge Åge" diskussions grupper hvor han fik et svar, som er en mulig løsning på at lave vores labyrinter nemmere, nemlig ved at læse et tekstfil, nemlig spillets "Level 0.map" osv. med en String reverse og så parse til en array2d eller metode. (Metoden Erik har skabt til at fjerne entities, evt.?) Niels var desværre ikke modig nok til også at spørge om hvad en string reverse så er? Nå, det er vel til at finde ud af....
 
 Erik lavede labyrinten i Level 2 færdig! Kæmpe arbejde! Updatede spillet til FXGL 4.2
 
@@ -64,3 +64,4 @@ Erik lavede labyrinten i Level 2 færdig! Kæmpe arbejde! Updatede spillet til F
 Niels satte nogle 3 coins ind, hhv. i Level 1 og i Level 2, som entities. Efter nogle tests lykkes det også at sætte lyd til, når player "spiser"/passerer hen over mønterne, der forsvinder. Da der ikke var anden lyd til rådighed blev det samme bib lyd, men hvis Erik har/kan finde en "klingende" - "pling" vil den være bedre. :)
 
 Erik fandt en bedre klingende lyd til når coins bliver samlet op, og tilføjet den til projektet. Har lavet coins variablen om til et array hvor man kan gemme 100 coins i den, men den kan senere udvides hvis vi har brug for at gemme flere coins i den. Har lavet en int variabel til at tælle point. Har gemt hver coin i coin arrayet i hver sit nummer, coin[0], coin[1], coin[2] osv. Har lavet en metode til at fjerne alle coins fra en level til når der kommer et level skift. Har lavet en metode for at fjerne wall til den 3 level, og en metode til at fjerne alle walls på en mere logisk måde for at skifte level. Har tilføjet noget i collision mellem player og coin så der bliver tilføjet 100 point til pointCounter variablen og teksten som viser point, bliver opdateret. 
+
