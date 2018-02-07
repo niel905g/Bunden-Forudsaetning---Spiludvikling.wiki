@@ -77,7 +77,7 @@ Niels forsætter med at indsætte flere coins på level 2. Samt har undersøgt /
 
 ### 07/02
 
-Niels skrev README.md filen, så nu mangler vi bare at gøre wiki'en færdig samt lave en jar fil af Labyrint Spillet!
+Niels skrev README.md filen, så nu mangler vi bare at gøre wiki'en færdig. Jar filen af Labyrint Spillet er lavet, testet og commitet. Se i out dir efter artifacts.
 
 
 
