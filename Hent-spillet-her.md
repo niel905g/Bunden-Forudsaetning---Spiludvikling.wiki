@@ -1,1 +1,1 @@
-Vores labyrint spil kan hentes her: https://github.com/niel905g/Bunden-Forudsaetning---Spiludvikling/raw/master/Jar%20fil/Labyrint%20Spil.jar
+Vores labyrint spil kan hentes her: [**Download**](https://github.com/niel905g/Bunden-Forudsaetning---Spiludvikling/raw/master/Jar%20fil/Labyrint%20Spil.jar)
