@@ -1,3 +1,5 @@
+**Nedenunder kan man læse om vores arbejdsprocess, og hvad vi har lavet dag for dag.**
+
 ### 25/01
 
 Vi startede med at gennemgå hvad Almas havde lavet, og besluttede os så, efter nogen overvejelse, at prøve at lave et Labyrint spil (MazeRunner).
